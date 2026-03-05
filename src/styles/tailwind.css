@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Brand Navy (fondo, estructura) ── */
+  --color-navy-950: #040D1F;
+  --color-navy-900: #071228;
+  --color-navy-800: #0C1A38;
+  --color-navy-700: #112044;
+  --color-navy-600: #1A3060;
+  --color-navy-500: #243D78;
+
+  /* ── Cyan / Green de acción (confianza, velocidad) ── */
+  --color-brand-400: #00E5A0;
+  --color-brand-500: #00C98A;
+  --color-brand-600: #00A870;
+
+  /* ── Accent blue eléctrico ── */
+  --color-electric-400: #4DA6FF;
+  --color-electric-500: #2C8FFF;
+  --color-electric-600: #1A78E8;
+
+  /* ── Gold para premium / highlights ── */
+  --color-gold-400: #FFD166;
+  --color-gold-500: #F4BA32;
+
+  /* ── Neutrals oscuros ── */
+  --color-surface-1: #0A1628;
+  --color-surface-2: #0F1F3D;
+  --color-surface-3: #162848;
+  --color-border: rgba(255,255,255,0.08);
+  --color-border-bright: rgba(255,255,255,0.18);
+
+  /* ── Texto ── */
+  --color-text-100: #FFFFFF;
+  --color-text-200: #E8EEF8;
+  --color-text-300: #A8BAD0;
+  --color-text-400: #6B84A0;
+
+  /* ── Semánticos (para seguir usando primary/accent en JSX si queda algo) ── */
+  --color-primary-50: #EEF4FF;
+  --color-primary-100: #DCE9FF;
+  --color-primary-600: #243D78;
+  --color-primary-700: #112044;
+  --color-primary-800: #0C1A38;
+  --color-primary-900: #071228;
+  --color-accent-400: #FFD166;
+  --color-accent-500: #F4BA32;
+  --color-neutral-50: #F8FAFC;
+  --color-neutral-100: #F1F5F9;
+  --color-neutral-200: #E2E8F0;
+  --color-neutral-400: #94A3B8;
+  --color-neutral-500: #64748B;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+}
